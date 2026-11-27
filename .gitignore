@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+.preview_appdata/
+.preview_cache/
+.venv/
+dist_exe/
+tools/_debug/
